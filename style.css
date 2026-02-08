@@ -1,0 +1,170 @@
+:root {
+    --main-bg: #ffe4e1;
+    --main-text: #444;
+    --accent: #ffb6c1;
+    --button-bg: #ff8fab;
+    --button-hover: #ff3c68;
+    --dark-bg: #2b2b2b;
+    --dark-text: #f2f2f2;
+    --dark-accent: #e87ea1;
+    --work-mode: #ff8fab;
+    --break-mode: #8fd3f4;
+    --timer-dark: #ffffff;
+  }
+  
+  body {
+    font-family: 'Cherry Bomb One', cursive;
+    text-align: center;
+    background-color: var(--main-bg);
+    color: var(--main-text);
+    transition: all 0.4s ease;
+    margin: 0;
+    padding: 15px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .container {
+    max-width: 300px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  h1 {
+    font-size: 2.2rem; /* Increased from 1.8rem */
+    margin: 0;
+    color: var(--main-text);
+  }
+  
+  .timer-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+  
+  #mascot {
+    width: 100px; /* Increased from 80px */
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  #timer {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: var(--main-text); /* Solid color instead of gradient */
+    margin: 5px 0;
+    transition: color 0.3s ease;
+  }
+  
+  .progress-container {
+    width: 100%;
+    height: 8px;
+    background-color: rgba(255, 182, 193, 0.3);
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  
+  .progress-bar {
+    height: 100%;
+    width: 100%;
+    background-color: var(--work-mode);
+    transition: width 0.5s linear, background-color 0.3s ease;
+  }
+  
+  .controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  button {
+    padding: 12px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--button-bg);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+  }
+  
+  button:hover {
+    background-color: var(--button-hover);
+    transform: translateY(-2px);
+  }
+  
+  button:active {
+    transform: translateY(0);
+  }
+  
+  button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none !important;
+  }
+  
+  .session-counter {
+    font-size: 1rem;
+    margin-top: 10px;
+    color: var(--main-text);
+  }
+  
+  .mode-indicator {
+    font-size: 1rem;
+    padding: 5px 15px;
+    border-radius: 15px;
+    background-color: var(--work-mode);
+    color: white;
+    transition: all 0.3s ease;
+  }
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-5px); }
+  }
+  
+  /* Dark mode styles */
+  .dark-mode {
+    background-color: var(--dark-bg);
+    color: var(--dark-text);
+  }
+  
+  .dark-mode h1 {
+    color: var(--dark-text);
+  }
+  
+  .dark-mode #timer {
+    color: var(--timer-dark); /* Solid color in dark mode */
+  }
+  
+  .dark-mode button {
+    background-color: var(--dark-accent);
+  }
+  
+  .dark-mode .session-counter {
+    color: var(--dark-text);
+  }
+  
+  .dark-mode .progress-container {
+    background-color: rgba(0, 0, 0, 0.3);
+  }
+  
+  /* Break mode styles */
+  .break-mode .progress-bar,
+  .break-mode .mode-indicator {
+    background-color: var(--break-mode);
+  }
+  
+  .break-mode .mode-indicator {
+    background-color: var(--break-mode);
+  }

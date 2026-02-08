@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Pomodoro Timer</h1>
+    
+    <div class="timer-display">
+      <img id="mascot" src="cute-cat-mascot.png" alt="Cute Cat Mascot">
+      <div id="timer">25:00</div>
+      <div class="mode-indicator" id="modeIndicator">Work Mode</div>
+    </div>
+
+    <div class="progress-container">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn"><i class="fas fa-play"></i></button>
+      <button id="pauseBtn" disabled><i class="fas fa-pause"></i></button>
+      <button id="resetBtn"><i class="fas fa-redo"></i></button>
+      <button id="themeToggle"><i class="fas fa-moon"></i></button>
+    </div>
+
+    <div class="session-counter">
+      <span id="sessionCount">0</span> Pomodoros Completed
+    </div>
+  </div>
+
+  <audio id="clickSound" src="https://assets.mixkit.co/sfx/preview/mixkit-modern-click-box-check-1120.mp3"></audio>
+  <audio id="alarmSound" src="https://assets.mixkit.co/sfx/preview/mixkit-alarm-digital-clock-beep-989.mp3"></audio>
+  
+  <script src="script.js"></script>
+</body>
+</html>
